@@ -70,7 +70,6 @@ jobs:
         with:
           distribution: 'zulu'
           java-version: |
-            6
             7
             8
             9
@@ -121,7 +120,6 @@ jobs:
         with:
           distribution: 'zulu'
           java-version: |
-            6
             7
             8
             9
@@ -172,7 +170,6 @@ jobs:
         with:
           distribution: 'zulu'
           java-version: |
-            6
             7
             8
             9
@@ -216,7 +213,6 @@ jobs:
         with:
           distribution: 'zulu'
           java-version: |
-            6
             7
             8
             9
